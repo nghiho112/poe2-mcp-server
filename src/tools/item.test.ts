@@ -18,6 +18,7 @@ vi.mock('../services/repoe.js', () => ({
 import { resolveEnglishBaseType } from '../services/api.js';
 import { lookupUniquePriceFromScout } from '../services/poe2scout.js';
 import { lookupBaseItem, lookupBaseItemByClass, matchAllModTiers } from '../services/repoe.js';
+import { DEFAULT_LEAGUE } from '../constants.js';
 import { registerItemParserTools } from './item.js';
 
 type ToolHandler = (args: Record<string, unknown>) => Promise<{
@@ -3206,7 +3207,7 @@ Item Level: 30
         expect(lookupUniquePriceFromScout).toHaveBeenCalledWith(
           'Circle of Guilt',
           'Rings',
-          'Dawn of the Hunt',
+          DEFAULT_LEAGUE,
         );
       });
     });
