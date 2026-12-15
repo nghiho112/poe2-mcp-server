@@ -9,7 +9,7 @@
 import { z } from 'zod';
 
 /** Hardcoded fallback league. Update each league rotation. */
-const FALLBACK_LEAGUE = 'Dawn of the Hunt';
+const FALLBACK_LEAGUE = 'Conquerors of Wraeclast';
 
 /**
  * Read a named CLI argument value from process.argv.
@@ -31,7 +31,8 @@ export const LeagueSchema = z
   .default(DEFAULT_LEAGUE)
   .describe(
     `PoE2 league name. Current default: "${DEFAULT_LEAGUE}". ` +
-      `Challenge leagues: "Dawn of the Hunt", "Fate of the Vaal", "Rise of the Abyssal". ` +
-      `Permanent leagues: "Standard", "Hardcore". ` +
-      `Hardcore variants: "HC Dawn of the Hunt".`,
+      `Current challenge league: "Conquerors of Wraeclast". ` +
+      `Variants: "HC Conquerors of Wraeclast", "SSF Conquerors of Wraeclast", "HC SSF Conquerors of Wraeclast". ` +
+      `Past leagues: "Runes of Aldur", "Forbidden Rites", "Fate of the Vaal", "Rise of the Abyssal", "Dawn of the Hunt". ` +
+      `Permanent leagues: "Standard", "Hardcore".`,
   );

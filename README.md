@@ -116,7 +116,7 @@ Override the default league used by all price/economy tools via `--league`:
 ]
 ```
 
-When not specified, defaults to the current challenge league (`Dawn of the Hunt`). The AI agent can still pass any league name per-request — this only changes the fallback.
+When not specified, defaults to the current challenge league (`Conquerors of Wraeclast`). The AI agent can still pass any league name per-request — this only changes the fallback.
 
 ### Claude Code
 
@@ -383,15 +383,16 @@ If the player uses a non-English game client:
 
 ## Supported Leagues
 
-Default league: **Dawn of the Hunt**. Configurable via `--league` CLI argument or by editing `FALLBACK_LEAGUE` in `src/constants.ts`. The AI agent can override per-request.
+Default league: **Conquerors of Wraeclast**. Configurable via `--league` CLI argument or by editing `FALLBACK_LEAGUE` in `src/constants.ts`. The AI agent can override per-request.
 
-| League           | Name (case-sensitive)                     |
-| ---------------- | ----------------------------------------- |
-| Softcore Trade   | `Dawn of the Hunt`                        |
-| Hardcore         | `HC Dawn of the Hunt`                     |
-| Previous leagues | `Fate of the Vaal`, `Rise of the Abyssal` |
-| Permanent SC     | `Standard`                                |
-| Permanent HC     | `Hardcore`                                |
+| League           | Name (case-sensitive)                                                                              |
+| ---------------- | -------------------------------------------------------------------------------------------------- |
+| Softcore Trade   | `Conquerors of Wraeclast`                                                                          |
+| Hardcore         | `HC Conquerors of Wraeclast`                                                                       |
+| SSF              | `SSF Conquerors of Wraeclast`, `HC SSF Conquerors of Wraeclast`                                    |
+| Previous leagues | `Runes of Aldur`, `Forbidden Rites`, `Fate of the Vaal`, `Rise of the Abyssal`, `Dawn of the Hunt` |
+| Permanent SC     | `Standard`                                                                                         |
+| Permanent HC     | `Hardcore`                                                                                         |
 
 ## Architecture
 
